@@ -4,7 +4,7 @@ Computer Engineering student at **UNICAMP** 🇧🇷
 Currently learning how to build, break, and understand software and systems.
 
 ## About me
-- Videogame enthusiast 🎮
+- Into cybersecurity
 - Interested in optimization problems and operating systems
 - Crazy over physics simulations
 
